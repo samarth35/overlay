@@ -1,0 +1,16 @@
+Choice Overlay bundles the x86-64 native libraries from the Windows tesserocr
+2.13.0 distribution on PyPI. The application calls the native Tesseract
+and Leptonica interfaces via ctypes.
+
+Package and source
+https://pypi.org/project/tesserocr/2.13.0/
+https://github.com/sirfz/tesserocr
+
+Tesseract and Leptonica sources
+https://github.com/tesseract-ocr/tesseract
+https://github.com/DanBloomberg/leptonica
+
+English language model distributed under the Apache License, Version 2.0
+https://github.com/tesseract-ocr/tessdata_best
+
+The bundled distribution's license texts are in the licenses directory.
