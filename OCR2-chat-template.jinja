@@ -1,9 +1,0 @@
-{%- for message in messages if message.role == "user" -%}
-    {%- for part in message.content -%}
-        {%- if part.type == "image" or part.type == "image_url" -%}
-            {{- "<image>\n" -}}
-        {%- elif part.type == "text" -%}
-            {{- part.text -}}
-        {%- endif -%}
-    {%- endfor -%}
-{%- endfor -%}
